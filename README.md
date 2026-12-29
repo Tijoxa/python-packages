@@ -19,6 +19,7 @@ snowpark-rs-session = { index = "tijoxa" }
 polars-cactus = { index = "tijoxa" }
 polars-smart-cache = { index = "tijoxa" }
 mosecapy = { index = "tijoxa" }
+tui = { index = "tijoxa" }
 ```
 
 To install `snowpark-rs[session]`, include both Snowpark source entries and list `snowpark-rs-session` as a direct dependency in `project.dependencies`. This lets uv apply its source entry when resolving the extra from the explicit index.
@@ -28,6 +29,8 @@ Polars SmartCache ships a pure Python wheel for Python 3.13 or newer. Snowpark b
 ## Publish a wheel
 
 Polars SmartCache and Denki Client wheels are published by the manual **Release Python wheels** workflows in [Tijoxa/polars-smart-cache](https://github.com/Tijoxa/polars-smart-cache/releases) and [Tijoxa/denki-client](https://github.com/Tijoxa/denki-client/releases). The Polars SmartCache repository also hosts historical releases for `snowpark-rs` and `snowpark-rs-session`, which keep their own pages in the Simple index. This repository refreshes the index from the public releases hourly. Run the **Publish package index** workflow to refresh it on demand.
+
+Tui publishes CPython 3.14 wheels through its manual **Release Python wheels** workflow. Its public release assets are hosted in this repository, and the same index refresh adds them to the Simple API.
 
 For other packages, follow these steps.
 

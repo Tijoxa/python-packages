@@ -13,6 +13,7 @@ from urllib.request import urlopen
 RELEASE_PROJECTS = {
     "Tijoxa/polars-smart-cache": ("polars-smart-cache", "snowpark-rs", "snowpark-rs-session"),
     "Tijoxa/denki-client": ("denki-client",),
+    "Tijoxa/python-packages": ("tui",),
 }
 SHA256 = re.compile(r"sha256:([a-f0-9]{64})")
 
